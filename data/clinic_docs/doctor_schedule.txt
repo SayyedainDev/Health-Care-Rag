@@ -1,0 +1,3 @@
+Doctor Availability Schedule
+
+Dr. Ahmed Khan, General Physician, is available Monday to Friday from 9:00 AM to 1:00 PM. Dr. Sana Malik, Dermatologist, is available Monday, Wednesday, and Friday from 3:00 PM to 7:00 PM. Dr. Ali Raza, Pediatrician, is available Tuesday, Thursday, and Saturday from 10:00 AM to 2:00 PM. Doctor schedules may change, so patients should confirm availability with reception before visiting.

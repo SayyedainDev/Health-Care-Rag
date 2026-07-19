@@ -1,0 +1,18 @@
+# Core
+langchain
+langgraph
+langchain-groq
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+langsmith
+faiss-cpu
+sentence-transformers
+python-dotenv
+typing-extensions
+
+# Web UI
+streamlit
+
+# Testing
+pytest

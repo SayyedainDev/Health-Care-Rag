@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How can I book an appointment?",
+    "expected_source": "appointment_policy.txt"
+  },
+  {
+    "question": "What time should I arrive before my appointment?",
+    "expected_source": "appointment_policy.txt"
+  },
+  {
+    "question": "When does the clinic open in the morning?",
+    "expected_source": "clinic_timings.txt"
+  },
+  {
+    "question": "How much does it cost to see a doctor?",
+    "expected_source": "consultation_fees.txt"
+  },
+  {
+    "question": "Which days is the doctor available?",
+    "expected_source": "doctor_schedule.txt"
+  },
+  {
+    "question": "What should I do if someone collapses at home?",
+    "expected_source": "emergency_policy.txt"
+  },
+  {
+    "question": "How long should I stop eating before my blood sugar test?",
+    "expected_source": "lab_test_instructions.txt"
+  },
+  {
+    "question": "Am I allowed to drink anything before my test?",
+    "expected_source": "lab_test_instructions.txt"
+  },
+  {
+    "question": "I ran out of my regular tablets, how do I get more?",
+    "expected_source": "medicine_refill_policy.txt"
+  },
+  {
+    "question": "When can I pick up my lab results?",
+    "expected_source": "report_collection.txt"
+  }
+]

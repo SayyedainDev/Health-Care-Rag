@@ -1,0 +1,3 @@
+Appointment Booking Policy
+
+Patients can book an appointment by calling the clinic reception at 042-555-0100 or by visiting the reception desk during clinic hours. Appointments should be booked at least one day in advance when possible. Walk-in patients may be accepted depending on doctor availability. Patients should arrive 15 minutes before their scheduled appointment for registration and verification.
